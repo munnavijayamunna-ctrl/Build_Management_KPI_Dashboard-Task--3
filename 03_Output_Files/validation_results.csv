@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Dashboard displays KPI cards and charts,Dashboard displays KPI cards and charts,Pass,Dashboard screenshot in 04_Evidence
+T02,Missing or empty input,Empty input should be identified,VALIDATION FAILED - Input file is empty,Pass,validate_dashboard.py terminal output
+T03,Constraint violation,Invalid data should be identified or rejected,VALIDATION FAILED - Invalid quantity found,Pass,validate_dashboard.py terminal output
+T04,Filter validation,Dashboard updates when month and region are selected,Dashboard values and charts changed,Pass,Month and Region filter test
